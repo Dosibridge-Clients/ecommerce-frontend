@@ -64,7 +64,7 @@ export default function Header() {
       setIsSearching(true);
       setShowDropdown(true);
       try {
-        const url = `${process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api'}/products/?search=${encodeURIComponent(searchQuery)}&page_size=5`;
+        const url = `${process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api'}/products/?search=${encodeURIComponent(searchQuery)}&page_size=5`;
         const res = await fetch(url);
         if (res.ok) {
           const data = await res.json();

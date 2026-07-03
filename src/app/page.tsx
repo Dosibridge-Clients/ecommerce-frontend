@@ -6,7 +6,7 @@ import FlashSale from '@/components/FlashSale';
 import JustForYou from '@/components/JustForYou';
 import Footer from '@/components/Footer';
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api';
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api';
 
 // Fetch both in parallel on the server — zero client-side waterfalls
 async function getHomeData() {

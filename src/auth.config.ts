@@ -41,7 +41,7 @@ export const authConfig = {
       // Handle Google Login
       if (account?.provider === 'google' && account.id_token) {
         try {
-          const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://ecommerce-backend-tau-lemon.vercel.app/api";
+          const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://dosishope-backend.vercel.app/api";
           const res = await fetch(`${API_URL}/users/google-login/`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },

@@ -43,7 +43,7 @@ export default function RegisterForm() {
         last_name: formData.lastName,
       };
 
-      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api';
+      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api';
       await axios.post(`${API_URL}/users/register/`, payload);
       
       // Redirect to login page on success

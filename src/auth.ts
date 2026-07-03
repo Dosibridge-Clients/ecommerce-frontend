@@ -22,7 +22,7 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
         }
 
         try {
-          const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://ecommerce-backend-tau-lemon.vercel.app/api";
+          const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://dosishope-backend.vercel.app/api";
           // 1. Get tokens
           const tokenRes = await fetch(`${API_URL}/token/`, {
             method: "POST",
