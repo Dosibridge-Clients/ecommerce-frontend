@@ -31,7 +31,7 @@ export default function JustForYou({ products: initialProducts, hasMoreInitial =
     setIsLoading(true);
     try {
       const nextPage = page + 1;
-      const url = `${process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api'}/products/?page=${nextPage}`;
+      const url = `${process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api'}/products/?page=${nextPage}`;
       const res = await fetch(url);
       if (res.ok) {
         const data = await res.json();

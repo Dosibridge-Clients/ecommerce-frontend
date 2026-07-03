@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 const SITE_URL = 'https://ecommerce-frontend-swart-one-17.vercel.app';
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api';
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Base routes

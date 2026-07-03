@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { getSession } from 'next-auth/react';
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api';
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api';
 
 export const api = axios.create({
   baseURL: API_URL,

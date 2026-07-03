@@ -20,7 +20,7 @@ export default function Footer() {
     }
     async function fetchSettings() {
       try {
-        const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api'}/products/footer/`);
+        const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api'}/products/footer/`);
         const data = await res.json();
         setSettings(data);
       } catch (error) {
