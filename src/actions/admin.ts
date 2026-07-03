@@ -3,7 +3,7 @@
 import { auth } from '@/auth';
 import { revalidatePath } from 'next/cache';
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api';
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api';
 
 async function getAuthHeaders() {
   const session = await auth();

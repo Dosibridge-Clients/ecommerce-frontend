@@ -41,7 +41,7 @@ export default function DashdarkEditProductPage({ params }: { params: Promise<{ 
   useEffect(() => {
     const fetchProduct = async () => {
       try {
-        const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api';
+        const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api';
         const res = await axios.get(`${API_URL}/products/${productId}/`);
         const product = res.data;
 
@@ -117,7 +117,7 @@ export default function DashdarkEditProductPage({ params }: { params: Promise<{ 
         category_name: formData.brand || "General",
       };
 
-      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api';
+      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api';
       const token = (session as any).accessToken;
 
       await axios.put(`${API_URL}/products/${productId}/`, payload, {

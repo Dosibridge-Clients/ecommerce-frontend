@@ -11,7 +11,7 @@ import {
   OrderItem 
 } from '../types';
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://ecommerce-backend-tau-lemon.vercel.app/api';
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://dosishope-backend.vercel.app/api';
 
 /** 
  * Upload a File object to Cloudinary via the backend /api/upload/ endpoint.
